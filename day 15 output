@@ -1,0 +1,5 @@
+"service","patients_admitted","patients_refused","avg_patient_satisfaction","staff_assigned","staff_present"
+"general_medicine",40,30,64,"27","28"
+"surgery",31,8,99,"22","25"
+"emergency",21,24,93,"29","39"
+"ICU",10,4,85,"48","34"
